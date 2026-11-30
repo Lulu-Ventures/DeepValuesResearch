@@ -14,6 +14,9 @@ podcast:
   - title: "Amazon.com (AMZN) — Amazon's CTO on the 12-Hour Outage That Built AWS"
     url: "https://open.spotify.com/episode/4tpRHRyvADnydKiIiyWHZK"
     lang: "en"
+  - title: "Amazon.com（AMZN）：亞馬遜2026年預計砸2200億美元：技術長為何不追最強AI模型"
+    url: "https://open.spotify.com/episode/4onloFdKsVEaEejEGUxEBU"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
