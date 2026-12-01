@@ -14,6 +14,9 @@ podcast:
   - title: "Aschenbrenner's AI Memo: Anthropic Code Output Up 45x"
     url: "https://open.spotify.com/episode/6zjyFRaEqlsEMT1Sy9J1FO"
     lang: "en"
+  - title: "前OpenAI研究員看懂AI，基金卻從高點回撤67%"
+    url: "https://open.spotify.com/episode/6NmsoJGwQBM14APWavnvMZ"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
