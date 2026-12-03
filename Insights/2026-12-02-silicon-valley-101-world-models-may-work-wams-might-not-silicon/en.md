@@ -9,7 +9,11 @@ source_urls:
   - title: "“世界模型may work、WAM不work”？硅谷聊机器人的下一步｜硅谷101年度线下大会"
     url: "https://www.youtube.com/watch?v=YRm4UuK-_tY"
   - title: "DEEPVALUES MONITOR BRIEF"
-youtube: []
+youtube:
+  - title: "Robot AI at $100 an Hour: Why Humans Still Cost Less"
+    url: "https://youtu.be/wBG3K4xZ4Qw"
+    lang: "en"
+    publish_at: "2026-12-03T17:30:00Z"
 podcast: []
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
