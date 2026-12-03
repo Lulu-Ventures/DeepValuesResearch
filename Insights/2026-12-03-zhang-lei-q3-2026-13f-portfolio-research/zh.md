@@ -8,6 +8,9 @@ notebook_id: "72359eff-4a5b-4b7a-b38a-3a0d8e143cfb"
 source_urls: []
 youtube: []
 podcast:
+  - title: "Zhang Lei: carteira nos EUA salta 85% para US$ 1,54 bi"
+    url: "https://open.spotify.com/episode/4F8bu0KK4WulkB8f23U6yP"
+    lang: "pt"
   - title: "Zhang Lei Raised Alibaba Shares 1,254%, PDD 789% | Investor Playbook"
     url: "https://open.spotify.com/episode/4osEh1sMmVDfQD5zBRv5C0"
     lang: "en"
