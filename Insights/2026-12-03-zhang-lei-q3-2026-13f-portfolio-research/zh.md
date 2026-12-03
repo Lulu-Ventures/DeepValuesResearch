@@ -11,6 +11,9 @@ podcast:
   - title: "Zhang Lei Raised Alibaba Shares 1,254%, PDD 789% | Investor Playbook"
     url: "https://open.spotify.com/episode/4osEh1sMmVDfQD5zBRv5C0"
     lang: "en"
+  - title: "張磊加碼阿里1254%，照抄他的13F年化卻僅3.4%｜投資大師心法"
+    url: "https://open.spotify.com/episode/1Np1NdXTP3GAIOJyrkhzxG"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
