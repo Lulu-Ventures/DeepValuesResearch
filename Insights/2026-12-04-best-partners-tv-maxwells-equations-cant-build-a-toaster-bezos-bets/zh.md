@@ -14,6 +14,9 @@ podcast:
   - title: "Bezos' Prometheus: 250 People, $14.5B Raised"
     url: "https://open.spotify.com/episode/0P1tjECM1CeuhC1NMY0NAT"
     lang: "en"
+  - title: "貝佐斯押注物理AI新創Prometheus：募資145億美元，9個月設計縮至12小時"
+    url: "https://open.spotify.com/episode/2ciaM6f7iyKjpwgkvK5viW"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
