@@ -10,7 +10,10 @@ source_urls:
   - title: "麦克斯韦方程组造不出烤箱：贝索斯押注物理AI​ | Jeff Bezos | 物理AI | Physical AI | Prometheus | 普罗米修斯 | 人工智能 | 大模型 | 黄仁勋"
     url: "https://www.youtube.com/watch?v=y2o5_EwWV_8"
 youtube: []
-podcast: []
+podcast:
+  - title: "Bezos' Prometheus: 250 People, $14.5B Raised"
+    url: "https://open.spotify.com/episode/0P1tjECM1CeuhC1NMY0NAT"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
