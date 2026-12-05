@@ -12,7 +12,10 @@ source_urls:
   - title: "Teaching in the AI Age: My Spring 2027 Class Offerings!"
     url: "https://www.youtube.com/watch?v=NrpMuK54RbA"
 youtube: []
-podcast: []
+podcast:
+  - title: "Damodaran: A $3 AI Valuation and the Judgment It Lacks | Investor Playbook"
+    url: "https://open.spotify.com/episode/0iWYZsrHPJORrmuzzqs8Ju"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
