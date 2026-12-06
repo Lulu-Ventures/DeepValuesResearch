@@ -14,7 +14,10 @@ source_urls:
   - title: "EDGAR Filing Documents for 0000919574-26-008115"
     url: "https://www.sec.gov/Archives/edgar/data/1061165/000091957426008115/0000919574-26-008115-index.htm"
 youtube: []
-podcast: []
+podcast:
+  - title: "Stephen Mandel's $1.39B Amazon Buy Trades 53% Above Value | Investor Playbook"
+    url: "https://open.spotify.com/episode/3y2nxzrw8grFUBWBFImT13"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
