@@ -12,7 +12,10 @@ source_urls:
   - title: "Why Tech's Biggest Companies Are Facing New Risks in 2027 | The Real Eisman Playbook Episode 87"
     url: "https://www.youtube.com/watch?v=FwxsLl2OLIk"
 youtube: []
-podcast: []
+podcast:
+  - title: "Steve Eisman on Big Tech: Google Search Growth Slowed to 12% | Investor Playbook"
+    url: "https://open.spotify.com/episode/5LpaiNHGpHrsWGGMG7b1Er"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
