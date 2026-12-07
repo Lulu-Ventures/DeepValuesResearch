@@ -12,7 +12,10 @@ source_urls:
   - title: "EDGAR Filing Documents for 0000919574-26-008096"
     url: "https://www.sec.gov/Archives/edgar/data/1056831/000091957426008096/0000919574-26-008096-index.htm"
 youtube: []
-podcast: []
+podcast:
+  - title: "Berkowitz's St. Joe Bet: 77.2% of a $1.55B Portfolio | Investor Playbook"
+    url: "https://open.spotify.com/episode/6h9yRxyyQmSJNN36SQumSR"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

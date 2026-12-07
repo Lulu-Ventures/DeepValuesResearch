@@ -16,7 +16,10 @@ source_urls:
   - title: "META Stock Analysis & Intrinsic Value · 23 reports"
     url: "https://research.deepvalues.ai/company/meta/"
 youtube: []
-podcast: []
+podcast:
+  - title: "Robert Vinall's Carvana Bet: $74 Price, $22.94 Value | Investor Playbook"
+    url: "https://open.spotify.com/episode/52X474lm7GkU5YwHptVbEw"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
