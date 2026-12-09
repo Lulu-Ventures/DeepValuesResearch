@@ -18,6 +18,10 @@ youtube:
   - title: "Lululemon: ventas caen 8.7% y cotiza 68% bajo valor base"
     url: "https://youtu.be/r3fcxizrL6o"
     lang: "es"
+  - title: "Lululemon美洲同店銷售暴跌19%,EPS卻靠關稅退稅超預期"
+    url: "https://youtu.be/NfxN4whQYjw"
+    lang: "zh"
+    publish_at: "2026-12-10T08:00:00Z"
 podcast:
   - title: "Lululemon Athletica (LULU) — Lululemon 3분기 영업이익률…"
     url: "https://open.spotify.com/episode/4Geh6CvpEEio3T9Wlq8zv2"
