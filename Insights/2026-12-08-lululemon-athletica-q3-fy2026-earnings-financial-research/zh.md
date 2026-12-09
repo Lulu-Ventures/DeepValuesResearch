@@ -14,7 +14,10 @@ source_urls:
     url: "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/lulu-20260201.htm"
   - title: "lulu-20261101"
     url: "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000150/lulu-20261101.htm"
-youtube: []
+youtube:
+  - title: "Lululemon: ventas caen 8.7% y cotiza 68% bajo valor base"
+    url: "https://youtu.be/r3fcxizrL6o"
+    lang: "es"
 podcast:
   - title: "Lululemon Athletica (LULU) — Lululemon 3분기 영업이익률…"
     url: "https://open.spotify.com/episode/4Geh6CvpEEio3T9Wlq8zv2"
