@@ -7,7 +7,11 @@ tickers: []
 notebook_id: "973b710f-6693-4c6f-b4c0-7c39ceb3bcef"
 source_urls:
   - title: "The Next Great Companies"
-youtube: []
+youtube:
+  - title: "OpenAI之後找2031年偉大企業：55家公司，護城河還是煙火秀？"
+    url: "https://youtu.be/lHc9GgtwOig"
+    lang: "zh"
+    publish_at: "2026-12-11T03:00:00Z"
 podcast: []
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
