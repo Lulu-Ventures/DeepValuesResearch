@@ -17,7 +17,10 @@ youtube:
     url: "https://youtu.be/K3qJWUTXH2E"
     lang: "zh"
     publish_at: "2026-12-11T08:00:00Z"
-podcast: []
+podcast:
+  - title: "聯準會華許升息一碼至4.25%:52%物價品項漲逾3%｜美股市場"
+    url: "https://open.spotify.com/episode/4UK1Ivz5lHw4MobvWZf6n6"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
