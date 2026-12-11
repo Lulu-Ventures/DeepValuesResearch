@@ -13,6 +13,9 @@ source_urls:
     url: "https://research.socialcapital.com/p/post-quantum-cryptography"
 youtube: []
 podcast:
+  - title: "Chamath Palihapitiya:Anthropic Claude找到後量子…｜投資大師心法"
+    url: "https://open.spotify.com/episode/3BZw6JsnygqKmbWQzkWjMI"
+    lang: "zh"
   - title: "Chamath Palihapitiya: AI Found a New Attack on Encryption | Investor Playbook"
     url: "https://open.spotify.com/episode/3BbOdZG6GZX0MH47A6hSCp"
     lang: "en"
