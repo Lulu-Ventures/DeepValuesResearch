@@ -12,7 +12,10 @@ source_urls:
   - title: "https://research.socialcapital.com/p/post-quantum-cryptography"
     url: "https://research.socialcapital.com/p/post-quantum-cryptography"
 youtube: []
-podcast: []
+podcast:
+  - title: "Chamath Palihapitiya: AI Found a New Attack on Encryption | Investor Playbook"
+    url: "https://open.spotify.com/episode/3BbOdZG6GZX0MH47A6hSCp"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
