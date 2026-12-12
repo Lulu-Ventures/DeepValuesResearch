@@ -21,7 +21,7 @@ youtube:
     lang: "en"
     publish_at: "2026-12-12T22:00:00Z"
 podcast:
-  - title: "Chamath Palihapitiya:Anthropic Claude找到後量子…｜投資大師心法"
+  - title: "Chamath Palihapitiya:Anthropic Claude找到後量子密碼新攻擊法"
     url: "https://open.spotify.com/episode/3BZw6JsnygqKmbWQzkWjMI"
     lang: "zh"
   - title: "Chamath Palihapitiya: AI Found a New Attack on Encryption | Investor Playbook"
