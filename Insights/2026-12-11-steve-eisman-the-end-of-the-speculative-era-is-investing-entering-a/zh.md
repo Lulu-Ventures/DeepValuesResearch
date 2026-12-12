@@ -12,7 +12,10 @@ source_urls:
   - title: "The End of the Speculative Era: Is Investing Entering a New Regime? | The Weekly Wrap"
     url: "https://www.youtube.com/watch?v=phClAVqjP74"
 youtube: []
-podcast: []
+podcast:
+  - title: "Steve Eisman: Adobe Stock at 7x P/E, Growth Down to 3% | Investor Playbook"
+    url: "https://open.spotify.com/episode/60W3lsHYqApSrzGAGp0fa0"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
