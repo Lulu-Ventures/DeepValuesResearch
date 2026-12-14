@@ -11,8 +11,14 @@ source_urls:
   - title: "DEEPVALUES MONITOR BRIEF"
   - title: "The Price of Financing an AI Data Center Is Going Up"
     url: "https://research.socialcapital.com/p/ai-data-center-financing"
-youtube: []
-podcast: []
+youtube:
+  - title: "Chamath Palihapitiya on Applied Digital's 9.6% Bond Yield"
+    url: "https://youtu.be/UFlofJj8USY"
+    lang: "en"
+podcast:
+  - title: "Chamath Palihapitiya on Applied Digital's 9.6% Bond Yield | Investor Playbook"
+    url: "https://open.spotify.com/episode/3BnsNuZ4snl4pdaURYpCuc"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---

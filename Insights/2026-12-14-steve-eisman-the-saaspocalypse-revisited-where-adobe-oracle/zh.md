@@ -11,8 +11,15 @@ source_urls:
     url: "https://en.wikipedia.org/wiki/Steve_Eisman"
   - title: "The SaaSpocalypse Revisited: Where Adobe, Oracle & ServiceNow Stand | The Real Eisman Playbook Ep 88"
     url: "https://www.youtube.com/watch?v=hefxQIDy_w0"
-youtube: []
-podcast: []
+youtube:
+  - title: "Steve Eisman on Why Adobe Stock Trades at 8x Free Cash Flow"
+    url: "https://youtu.be/9uWoDnQzAQE"
+    lang: "en"
+    publish_at: "2026-12-15T01:30:00Z"
+podcast:
+  - title: "Steve Eisman on Why Adobe Stock Trades at 8x Free Cash Flow | Investor Playbook"
+    url: "https://open.spotify.com/episode/53RSKb8jyez2j3KjYkfzEO"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
