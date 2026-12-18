@@ -19,10 +19,17 @@ youtube:
   - title: "Micron Stock at $810: 72% Below Base-Case Intrinsic Value"
     url: "https://youtu.be/gb-R1jtuv7M"
     lang: "en"
+  - title: "美光股價810美元隱含負10%成長，資料中心營收卻年增778%"
+    url: "https://youtu.be/EcZ6mjLWdnE"
+    lang: "zh"
+    publish_at: "2026-12-19T12:15:00Z"
 podcast:
   - title: "Micron Technology (MU) — Micron Stock at $810: 72% Below Base-Case Intrinsic Value"
     url: "https://open.spotify.com/episode/23uLsZdhClb9kKu4wixFGT"
     lang: "en"
+  - title: "Micron Technology（MU）：美光股價810美元隱含負10%成長…"
+    url: "https://open.spotify.com/episode/6KITEo7TcSjO8U4lucl7D7"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
