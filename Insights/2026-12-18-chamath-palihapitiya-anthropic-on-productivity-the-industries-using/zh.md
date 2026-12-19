@@ -15,7 +15,16 @@ youtube:
   - title: "Chamath Palihapitiya談AI債務1.2兆美元：79%私人軟體貸款遭減記"
     url: "https://youtu.be/J-ywlMx8oMg"
     lang: "zh"
-podcast: []
+  - title: "Anthropic AI Agents and 79% of Software Loans Marked Down"
+    url: "https://youtu.be/_dT7OX0F1so"
+    lang: "en"
+podcast:
+  - title: "Chamath Palihapitiya談AI債務1.2兆美元：79%私人軟體貸款遭減記"
+    url: "https://open.spotify.com/episode/5XEDoDhENLgCgZcmmCmDQA"
+    lang: "zh"
+  - title: "Anthropic AI Agents and 79% of Software Loans Marked Down"
+    url: "https://open.spotify.com/episode/1OKUz4yEiaahdo7ues1SeV"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
