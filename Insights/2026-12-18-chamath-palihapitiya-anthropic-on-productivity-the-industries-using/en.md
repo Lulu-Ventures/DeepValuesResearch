@@ -11,7 +11,10 @@ source_urls:
   - title: "Chamath Palihapitiya - Wikipedia"
     url: "https://en.wikipedia.org/wiki/Chamath_Palihapitiya"
   - title: "DEEPVALUES MONITOR BRIEF"
-youtube: []
+youtube:
+  - title: "Chamath Palihapitiya談AI債務1.2兆美元：79%私人軟體貸款遭減記"
+    url: "https://youtu.be/J-ywlMx8oMg"
+    lang: "zh"
 podcast: []
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
