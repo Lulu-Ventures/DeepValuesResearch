@@ -9,8 +9,14 @@ source_urls:
   - title: "DEEPVALUES MONITOR BRIEF"
   - title: "The Worst WallStreetBets Losses of 2026"
     url: "https://www.youtube.com/watch?v=XxB2a5Xn2Ho"
-youtube: []
-podcast: []
+youtube:
+  - title: "Reddit Stock Fell 29% on 53% Growth: One Trader Lost $4.5M"
+    url: "https://youtu.be/x20IvkynVEo"
+    lang: "en"
+podcast:
+  - title: "Reddit Stock Fell 29% on 53% Growth: One Trader Lost $4.5M | Stock Market"
+    url: "https://open.spotify.com/episode/419ADSA1KuYlU9H05NeSbp"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
