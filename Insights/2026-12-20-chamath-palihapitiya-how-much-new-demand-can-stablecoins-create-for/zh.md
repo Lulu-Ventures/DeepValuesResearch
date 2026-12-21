@@ -11,8 +11,15 @@ source_urls:
   - title: "DEEPVALUES MONITOR BRIEF"
   - title: "How much new demand can stablecoins create for Treasury bills?"
     url: "https://research.socialcapital.com/p/stablecoins-treasury-bills"
-youtube: []
-podcast: []
+youtube:
+  - title: "Chamath Says $100 Into Stablecoins May Cut T-Bill Demand $23"
+    url: "https://youtu.be/wal2heOeFog"
+    lang: "en"
+    publish_at: "2026-12-21T14:00:00Z"
+podcast:
+  - title: "Chamath Says $100 Into Stablecoins May Cut T-Bill Demand $23 | Investor Playbook"
+    url: "https://open.spotify.com/episode/6PEPhKYIKo2NHnjy1GlR2F"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
