@@ -14,6 +14,9 @@ youtube:
     lang: "en"
     publish_at: "2026-12-21T23:00:00Z"
 podcast:
+  - title: "Arthur Brooks' AI Twin: 2.5M Words Can't Solve Happiness"
+    url: "https://open.spotify.com/episode/3VDunNKTtNfTvTLit7oZfb"
+    lang: "en"
   - title: "Arthur Brooks: Why High Achievers Win and Stay Miserable | Value Investing"
     url: "https://open.spotify.com/episode/3fOhIWa6v1LNCC5plMnH4v"
     lang: "en"
