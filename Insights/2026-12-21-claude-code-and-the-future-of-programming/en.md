@@ -6,8 +6,15 @@ category: "ai"
 tickers: []
 notebook_id: "92c126f8-a021-4704-a7f2-f490e604bcc5"
 source_urls: []
-youtube: []
-podcast: []
+youtube:
+  - title: "Boris Cherny Says Claude Writes 100% of Claude Code"
+    url: "https://youtu.be/k6bALRzkbfU"
+    lang: "en"
+    publish_at: "2026-12-21T15:00:00Z"
+podcast:
+  - title: "Boris Cherny Says Claude Writes 100% of Claude Code | AI Explained"
+    url: "https://open.spotify.com/episode/2OsWRvgKEX052ECnWLnsQW"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
