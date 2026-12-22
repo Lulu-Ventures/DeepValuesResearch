@@ -13,6 +13,9 @@ podcast:
   - title: "Aswath Damodaran談Nvidia股票：市值曾達6兆美元，現約3兆美元｜美股市場"
     url: "https://open.spotify.com/episode/4yoDgjMXJxVTdcH36oR5zD"
     lang: "zh"
+  - title: "Aswath Damodaran on Nvidia Stock: $6T Peak, Now Around $3T | Stock Market"
+    url: "https://open.spotify.com/episode/6PmcihlUx12ZCUipuc04sv"
+    lang: "en"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
