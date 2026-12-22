@@ -13,7 +13,17 @@ youtube:
     url: "https://youtu.be/-tZWlOCVMog"
     lang: "en"
     publish_at: "2026-12-22T15:00:00Z"
-podcast: []
+  - title: "Meta肌電手環登上Nature：陌生人免校準，手勢與手寫準確率超過90%"
+    url: "https://youtu.be/pTrcVJ_a8pk"
+    lang: "zh"
+    publish_at: "2026-12-24T09:30:00Z"
+podcast:
+  - title: "Meta's Neural Wristband: Over 90% Accuracy, Zero Calibration | AI Explained"
+    url: "https://open.spotify.com/episode/5uUm97kp50sGi2iU0XUple"
+    lang: "en"
+  - title: "Meta肌電手環登上Nature：陌生人免校準，手勢與手寫準確率超過90%｜AI 前沿"
+    url: "https://open.spotify.com/episode/31yivBCHtRUc3LlJidSmb7"
+    lang: "zh"
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
 ---
