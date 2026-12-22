@@ -8,7 +8,11 @@ notebook_id: "29a1d482-1853-4769-9e08-a3fefe6f03ce"
 source_urls:
   - title: "【科技】Meta“意念操控”腕带sEMG-RD | Nature最新研究 | 非侵入神经接口 | 手势操控 | 肌电图 | 脑机接口 | EEG | 神经网络 | LSTM | 优势与应用前景"
     url: "https://www.youtube.com/watch?v=q19UWQ7uHys"
-youtube: []
+youtube:
+  - title: "Meta's Neural Wristband: Over 90% Accuracy, Zero Calibration"
+    url: "https://youtu.be/-tZWlOCVMog"
+    lang: "en"
+    publish_at: "2026-12-22T15:00:00Z"
 podcast: []
 generated_by: "NotebookLM + DeepValues editors"
 disclosure: "AI-assisted"
